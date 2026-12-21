@@ -9,6 +9,7 @@ title_separator          : "-"
 name                     : "Gary Rafferty"
 description              : "Thoughts and musings"
 url                      : "https://garyrafferty.com"
+baseurl                  : "" # The custom domain is served at the root.
 repository               : "gary-rafferty/gary-rafferty.github.com"
 words_per_minute         : 200
 google_site_verification : 'AU2WGXIWwLDomeI45iRYfLSIjqRnrNJ3FWJqEQwsqxA'
