@@ -1,0 +1,52 @@
+name: Jekyll build
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      JEKYLL_ENV: production
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+      - name: Save resolved dependencies
+        uses: actions/upload-artifact@v7
+        with:
+          name: gemfile-lock
+          path: Gemfile.lock
+          if-no-files-found: error
+          retention-days: 7
+      - name: Build site
+        run: bundle exec jekyll build --safe --baseurl ''
+      - name: Check expected output
+        run: |
+          test -s _site/index.html
+          test -s _site/sitemap.xml
+          test -s _site/feed.xml
+          test -s _site/assets/css/main.css
+          test -s _site/assets/js/main.min.js
+          test -s _site/assets/images/avatar.jpeg
+          grep -Fq 'href="/assets/css/main.css"' _site/index.html
+          grep -Fq 'src="/assets/js/main.min.js"' _site/index.html
+          grep -Fq 'src="/assets/images/avatar.jpeg"' _site/index.html
+          grep -Fq '<loc>https://garyrafferty.com/about/</loc>' _site/sitemap.xml
+          ! grep -Fq '/pages/gary-rafferty/' _site/index.html
+      - name: Upload site preview
+        uses: actions/upload-artifact@v7
+        with:
+          name: jekyll-site
+          path: _site/
+          if-no-files-found: error
+          retention-days: 7

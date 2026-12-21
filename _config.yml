@@ -1,5 +1,5 @@
 
-remote_theme             : "mmistakes/minimal-mistakes@4.14.2"
+remote_theme             : "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
@@ -9,6 +9,7 @@ title_separator          : "-"
 name                     : "Gary Rafferty"
 description              : "Thoughts and musings"
 url                      : "https://garyrafferty.com"
+baseurl                  : "" # The custom domain is served at the root.
 repository               : "gary-rafferty/gary-rafferty.github.com"
 words_per_minute         : 200
 google_site_verification : 'AU2WGXIWwLDomeI45iRYfLSIjqRnrNJ3FWJqEQwsqxA'

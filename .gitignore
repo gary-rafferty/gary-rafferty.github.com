@@ -3,4 +3,7 @@
 _site/
 notes.txt
 .sass-cache
-Gemfile.lock
+.bundle/
+vendor/bundle/
+.jekyll-cache/
+.jekyll-metadata
