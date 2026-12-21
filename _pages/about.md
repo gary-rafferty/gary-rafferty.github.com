@@ -7,9 +7,11 @@ author_profile: false
 
 Hi, I'm Gary!
 
-I work at [Stripe](https://stripe.com) as an Engineering Manager, where I am helping to increase the GDP of the internet, by improving the reliability of our Local Payment Methods.
+I work at [Nitro](https://www.gonitro.com) as a Senior Engineering Manager, with a focus on platform engineering, integrations and forward-deployed engineering. I'm particularly interested in how we evolve software platforms to support new modes of consumption in an increasingly agentic world.
 
-I previously worked at [Zalando](https://www.zalando.ie) as a Head of Engineering, where I led an engineering department within our Platform Strategy - helping to create a connected fashion world.
+Prior to Nitro, I worked at [Stripe](https://stripe.com) as an Engineering Manager, leading a team focused on the platformisation and reliability of local payment methods, helping to increase the GDP of the internet.
+
+Before Stripe, I worked at [Zalando](https://www.zalando.ie) as a Head of Engineering, where I led an engineering department within our Platform Strategy - helping to create a connected fashion world.
 
 Before Zalando, I worked at [Lonely Planet](https://www.lonelyplanet.com/) leading a cross-functional engineering team who were responsible
 for the development and operations of the authoring and editing platform that
