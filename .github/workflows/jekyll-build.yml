@@ -1,0 +1,43 @@
+name: Jekyll build
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      JEKYLL_ENV: production
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+      - name: Save resolved dependencies
+        uses: actions/upload-artifact@v7
+        with:
+          name: gemfile-lock
+          path: Gemfile.lock
+          if-no-files-found: error
+          retention-days: 7
+      - name: Build site
+        run: bundle exec jekyll build --safe
+      - name: Check expected output
+        run: |
+          test -s _site/index.html
+          test -s _site/sitemap.xml
+      - name: Upload site preview
+        uses: actions/upload-artifact@v7
+        with:
+          name: jekyll-site
+          path: _site/
+          if-no-files-found: error
+          retention-days: 7
