@@ -9,7 +9,10 @@ I've accumulated quite a collection of notebooks over the years. I don't have a 
 
 As a result, I've developed a habit of writing things down. Meeting notes, ideas, questions, diagrams and to-do lists have all found their way into physical notebooks or, more often in recent years, a collection of text files edited in Vim.
 
-<!-- TODO: Insert photograph of notebooks here before publishing. -->
+![A stack of my notebooks from 2020 to 2026](/assets/images/engineering-management-operating-system/notebooks.jpg){: .align-center width="400" style="width: 400px; max-width: 100%; height: auto;"}
+
+*Seven years of notes. Grep'ing them is another matter entirely.*
+{: .text-center}
 
 I'm reasonably good at capturing information. I'm considerably less good at remembering when or where I captured it.
 
