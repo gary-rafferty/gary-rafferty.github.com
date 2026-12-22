@@ -11,7 +11,7 @@ Much of my learning has been focused on AI and, more specifically, agentic syste
 
 Perhaps what interests me most is not what has changed in the intervening years, but what hasn't.
 
-![My copy of Thinking in Systems: A Primer by Donella Meadows](/assets/images/thinking-in-systems/book-cover.jpeg){: .align-center width="360"}
+![My copy of Thinking in Systems: A Primer by Donella Meadows](/assets/images/thinking-in-systems/book-cover.jpeg){: .align-center width="260" style="width: 260px; max-width: 100%; height: auto;"}
 
 ## Understanding the whole
 
