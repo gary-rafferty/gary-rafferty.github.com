@@ -1,6 +1,6 @@
 ---
 layout: single
-title: My Engineering Management Operating System
+title: "Claude Code, Vim and a Forgetful Engineering Manager"
 categories: [ai]
 tags: [ai, agents, engineering-management, claude-code]
 ---
